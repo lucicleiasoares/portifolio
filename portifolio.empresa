@@ -1,0 +1,27 @@
+<?php
+$perfil = [
+    "nome" => "João Carlos da Silva",
+    "registro" => "CREA-SP 123456/D",
+    "endereco" => [
+        "rua" => "Av. Engenheiro Luís Carlos Berrini",
+        "numero" => "1748",
+        "bairro" => "Cidade Monções",
+        "cidade" => "São Paulo",
+        "estado" => "SP",
+        "cep" => "04571-000"
+    ]
+];
+
+$projeto = [
+    "titulo" => "Projeto Técnico de Instalação Elétrica Predial",
+    "tipo" => "Baixa Tensão – NBR 5410",
+    "cliente" => "Edifício Comercial Alpha",
+    "area" => "2.350 m²",
+    "software" => ["AutoCAD", "Revit MEP", "Excel"],
+    "normas" => [
+        "ABNT NBR 5410",
+        "NR-10",
+        "NBR 13570"
+    ],
+    "descricao" => "Projeto elétrico completo contemplando dimensionamento de circuitos, quadros de distribuição, diagramas unifilares e memorial descritivo."
+];
